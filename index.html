@@ -351,9 +351,6 @@
   .course-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;}
   .course-cta{display:inline-flex;align-items:center;gap:8px;background:var(--bg-main);color:var(--text-main);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;transition:transform .15s ease;}
   .course-cta:hover{transform:translateY(-1px);}
-  .course-promo{font-size:.92rem;font-weight:500;}
-  .course-banner .promo-code{background:transparent;color:#fff;border-color:rgba(255,255,255,.75);}
-  .course-banner .promo-code:hover{background:#fff;color:#8E4A50;border-color:#fff;}
   @media (max-width:760px){
     .course-banner{padding:24px 18px 22px;}
     .course-program{grid-template-columns:1fr;}
@@ -469,19 +466,20 @@
     <div class="card-grid" data-group="practice"></div>
 
     <aside class="course-banner" aria-labelledby="courseTitle">
-      <span class="course-eyebrow">Курс Good Point · старт 16 ноября</span>
-      <h3 id="courseTitle">Хотите исследовать свою сексуальность глубже?</h3>
-      <p class="course-lead">Для этого мы в Good Point придумали курс <strong>«Как хочет женщина?»</strong> — трёхнедельное исследование женской сексуальности вместе с психологами.</p>
-      <p class="course-lead">Это не курс о том, как стать более раскрепощённой, научиться хотеть чаще или соответствовать чьим-то представлениям о сексуальной женщине. Это пространство, где можно с любопытством и без стыда познакомиться с собой.</p>
+      <span class="course-eyebrow">Научный клуб Good Point · старт 13 января</span>
+      <h3 id="courseTitle">Хотите глубже исследовать свою сексуальность?</h3>
+      <p class="course-lead">Приглашаем в новый сезон <strong>Научного клуба Good Point</strong>. Три месяца будем разбираться в женской сексуальности с разных сторон: через науку, культуру, совместные обсуждения и саморефлексию.</p>
       <ul class="course-program">
-        <li><b>Встречи с психологами</b>Будем разбираться, как формируется сексуальность, откуда берётся желание, что влияет на возбуждение и удовольствие.</li>
-        <li><b>Киноклуб</b>Посмотрим на сексуальность через истории героев фильмов и сериалов, обсудим знакомые и неочевидные сценарии близости.</li>
-        <li><b>Индивидуальные практики</b>Попробуем лучше замечать свои ощущения, желания и установки. Делать их можно самостоятельно, делиться результатами ни с кем не нужно.</li>
+        <li><b>Исследования</b>Посмотрим на исследования женской сексуальности, чтобы отделить научные данные от мифов и стереотипов.</li>
+        <li><b>Тело и желание</b>Встретимся с реабилитологом Клиники Фомина Маргаритой Шатиловой: обсудим физиологию и связь сексуального желания с телом.</li>
+        <li><b>Эстер Перель</b>Прочитаем книгу семейного терапевта Эстер Перель о желании в длительных отношениях и поговорим о том, как поддерживать близость.</li>
+        <li><b>Кино и поп-культура</b>На примере фильмов разберём, как сексуальность представлена в поп-культуре и как эти образы влияют на наши представления о себе и отношениях.</li>
+        <li><b>«Нормальные люди»</b>Прочитаем «Нормальных людей» и обсудим, как в книге показаны желание, отношения и близость.</li>
+        <li><b>Антропология</b>Антрополог Любовь Голубева расскажет, как была устроена сексуальность наших предков и как исторический, культурный и социальный опыт влияет на нас сегодня.</li>
       </ul>
-      <p class="course-note">Можно участвовать с выключенной камерой, не рассказывать личное и просто слушать. Старт 16 ноября, но встречи будут доступны и в записи.</p>
+      <p class="course-note">Новый сезон Научного клуба стартует 13 января.</p>
       <div class="course-actions">
-        <a class="course-cta" href="https://good-point.ru/female_sexuality?utm_source=telegram&amp;utm_medium=post&amp;utm_campaign=sexual&amp;utm_term=kurs" target="_blank" rel="noopener">Узнать о курсе и присоединиться →</a>
-        <span class="course-promo">Промокод <button type="button" class="promo-code" id="coursePromoBtn">GUIDE <span class="copy-hint">📋</span></button> даст скидку</span>
+        <a class="course-cta" href="https://good-point.ru/science_club?utm_source=gp_guide&amp;utm_medium=owned&amp;utm_campaign=gp_sc_2027q1&amp;utm_content=club_banner" target="_blank" rel="noopener">Купить доступ по ранней цене →</a>
       </div>
     </aside>
   </section>
@@ -829,10 +827,6 @@
 
   /* ---- Promo code ---- */
   document.getElementById("promoCodeBtn").addEventListener("click", function(){
-    copyToClipboard("GUIDE", "Промокод GUIDE скопирован");
-  });
-
-  document.getElementById("coursePromoBtn").addEventListener("click", function(){
     copyToClipboard("GUIDE", "Промокод GUIDE скопирован");
   });
 
